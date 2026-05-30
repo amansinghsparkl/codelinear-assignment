@@ -1,6 +1,6 @@
 "use client";
 import { motion } from "motion/react";
-import { Linkedin, Twitter, MapPin } from "lucide-react";
+import { MapPin } from "lucide-react";
 
 const offices = [
   { city: "London", country: "United Kingdom" },
@@ -70,11 +70,12 @@ export default function Footer() {
             <p className="text-white font-semibold text-sm mb-4">Our Socials</p>
             <div className="flex gap-3">
               <a href="#" className="w-9 h-9 rounded-lg bg-dark-card border border-dark-border flex items-center justify-center text-text-muted hover:text-white hover:border-primary/30 transition-all">
-                <Linkedin size={16} />
-              </a>
-              <a href="#" className="w-9 h-9 rounded-lg bg-dark-card border border-dark-border flex items-center justify-center text-text-muted hover:text-white hover:border-primary/30 transition-all">
-                <Twitter size={16} />
-              </a>
+            IN
+          </a>
+
+            <a href="#" className="w-9 h-9 rounded-lg bg-dark-card border border-dark-border flex items-center justify-center text-text-muted hover:text-white hover:border-primary/30 transition-all">
+            X
+            </a>
             </div>
           </div>
         </div>
